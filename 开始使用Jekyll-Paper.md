@@ -1,4 +1,4 @@
-# 关于Jekyll Paper for Github
+# 关于Jekyll Paper
 
 Jekyll Paper是一个依照纸质书籍排版设计的Jekyll主题，它旨在于帮助你以最方便最快捷的方式创建自己的博客。Jekyll Paper的设计风格以简洁为主，仿照书本的排版设计，使读者能专注于文章的阅读。
 
