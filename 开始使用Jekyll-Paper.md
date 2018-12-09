@@ -1,5 +1,7 @@
 # 关于Jekyll Paper
 
+![Jekyll-Paper](https://github.com/ghosind/Jekyll-Paper/blob/master/favicon.ico)
+
 Jekyll Paper是一个依照纸质书籍排版设计的Jekyll主题，它旨在于帮助你以最方便最快捷的方式创建自己的博客。Jekyll Paper的设计风格以简洁为主，仿照书本的排版设计，使读者能专注于文章的阅读。
 
 Jekyll Paper具有Github Pages版本，可查看[Jekyll Paper for Github](https://github.com/ghosind/Jekyll-Paper-Github)项目。
@@ -16,6 +18,8 @@ Jekyll Paper具有Github Pages版本，可查看[Jekyll Paper for Github](https:
 - 可配置菜单栏
 - 多语言支持
 - 分类索引页
+- SEO优化
+- 评论支持
 
 # 如何使用
 
@@ -52,6 +56,9 @@ Jekyll Paper的使用方法十分简单，只需要简单的几步即可创建�
 - English (英语)
 - Español (西班牙语)
 - Français (法语)
+- Deutsche (德语)
+- 日本語 (日语)
+- Português (葡萄牙语)
 
 # 参与项目
 
